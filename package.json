@@ -1,0 +1,45 @@
+{
+  "name": "@justice-os/experiment-lab",
+  "version": "0.1.0",
+  "description": "A/B testing framework purpose-built for justice applications — run experiments on UI flows, messaging, and interventions with fairness-aware analysis",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "test": "jest --coverage",
+    "lint": "eslint src/ --ext .ts,.tsx",
+    "format": "prettier --write src/"
+  },
+  "keywords": [
+    "justice",
+    "a/b-testing",
+    "experimentation",
+    "fairness",
+    "legal-tech",
+    "feature-flags",
+    "statistics"
+  ],
+  "author": "Justice OS Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dougdevitre/justice-experiment-lab"
+  },
+  "dependencies": {
+    "uuid": "^9.0.0",
+    "mathjs": "^12.0.0",
+    "jstat": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^9.0.0",
+    "eslint": "^8.50.0",
+    "jest": "^29.7.0",
+    "prettier": "^3.1.0",
+    "ts-jest": "^29.1.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
